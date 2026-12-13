@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1600" y2="900" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#050B18"/>
+      <stop offset="55%" stop-color="#0B1426"/>
+      <stop offset="100%" stop-color="#111C33"/>
+    </linearGradient>
+    <radialGradient id="glowBlue" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1150 410) rotate(90) scale(360 560)">
+      <stop offset="0%" stop-color="#2563EB" stop-opacity="0.34"/>
+      <stop offset="55%" stop-color="#1D4ED8" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#0B1426" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="floor" x1="800" y1="560" x2="800" y2="900" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#091122" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#040812"/>
+    </linearGradient>
+    <linearGradient id="carBody" x1="700" y1="360" x2="1480" y2="590" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#334155"/>
+      <stop offset="35%" stop-color="#1E293B"/>
+      <stop offset="70%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#1E293B"/>
+    </linearGradient>
+    <linearGradient id="suvBody" x1="860" y1="270" x2="1520" y2="520" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E3A5F"/>
+      <stop offset="50%" stop-color="#0F2342"/>
+      <stop offset="100%" stop-color="#091529"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="900" y1="310" x2="1320" y2="430" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#93C5FD" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#0F172A" stop-opacity="0.9"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E2E8F0"/>
+      <stop offset="100%" stop-color="#64748B"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <ellipse cx="1150" cy="410" rx="560" ry="360" fill="url(#glowBlue)"/>
+
+  <!-- Architectural light ribs -->
+  <g opacity="0.14" stroke="#60A5FA" stroke-width="1.5">
+    <line x1="780" y1="0" x2="780" y2="565"/>
+    <line x1="940" y1="0" x2="940" y2="565"/>
+    <line x1="1100" y1="0" x2="1100" y2="565"/>
+    <line x1="1260" y1="0" x2="1260" y2="565"/>
+    <line x1="1420" y1="0" x2="1420" y2="565"/>
+  </g>
+
+  <!-- Studio Floor -->
+  <rect y="560" width="1600" height="340" fill="url(#floor)"/>
+  <line x1="0" y1="560" x2="1600" y2="560" stroke="#3B82F6" stroke-opacity="0.22" stroke-width="2"/>
+  <g opacity="0.12" stroke="#93C5FD" stroke-width="1">
+    <line x1="650" y1="560" x2="350" y2="900"/>
+    <line x1="850" y1="560" x2="720" y2="900"/>
+    <line x1="1050" y1="560" x2="1080" y2="900"/>
+    <line x1="1250" y1="560" x2="1460" y2="900"/>
+    <line x1="200" y1="640" x2="1600" y2="640"/>
+    <line x1="100" y1="740" x2="1600" y2="740"/>
+  </g>
+
+  <!-- Background Luxury SUV Silhouette (Right-Rear) -->
+  <g opacity="0.92">
+    <ellipse cx="1220" cy="566" rx="285" ry="20" fill="#020617" opacity="0.85"/>
+    <path d="M920 470 C925 430, 955 405, 1005 395 L1085 335 C1115 316, 1155 310, 1220 310 L1375 312 C1418 313, 1455 335, 1482 380 L1505 425 C1516 445, 1516 485, 1502 505 L1470 515 L930 515 C915 505, 915 485, 920 470 Z" fill="url(#suvBody)" stroke="#3B82F6" stroke-opacity="0.28" stroke-width="2"/>
+    <path d="M1085 344 C1114 326, 1152 322, 1214 322 L1362 324 C1394 325, 1418 342, 1432 375 L1042 380 Z" fill="url(#glass)"/>
+    <path d="M930 436 L1005 428 L992 444 L924 446 Z" fill="#60A5FA" opacity="0.9"/>
+    <circle cx="1040" cy="516" r="50" fill="#090D16" stroke="#334155" stroke-width="5"/>
+    <circle cx="1040" cy="516" r="32" fill="none" stroke="url(#rim)" stroke-width="4"/>
+    <circle cx="1395" cy="516" r="50" fill="#090D16" stroke="#334155" stroke-width="5"/>
+    <circle cx="1395" cy="516" r="32" fill="none" stroke="url(#rim)" stroke-width="4"/>
+  </g>
+
+  <!-- Foreground Performance Fastback Sedan -->
+  <g>
+    <ellipse cx="1055" cy="618" rx="370" ry="26" fill="#020617" opacity="0.92"/>
+    <ellipse cx="1055" cy="615" rx="310" ry="12" fill="#2563EB" opacity="0.16"/>
+    <!-- Body -->
+    <path d="M685 538 C688 494, 735 466, 825 454 L945 384 C992 358, 1045 348, 1125 348 L1265 352 C1325 355, 1378 386, 1418 438 L1448 485 C1458 504, 1456 544, 1435 562 L1390 572 L725 572 C692 568, 682 556, 685 538 Z" fill="url(#carBody)" stroke="#475569" stroke-width="2"/>
+    <!-- Beltline highlight -->
+    <path d="M745 480 C880 462, 1140 448, 1410 468" stroke="#60A5FA" stroke-opacity="0.45" stroke-width="2.5"/>
+    <!-- Cabin Glass -->
+    <path d="M936 446 L972 396 C1008 366, 1054 360, 1124 360 L1246 364 C1298 367, 1340 392, 1372 440 Z" fill="url(#glass)"/>
+    <line x1="1132" y1="360" x2="1122" y2="444" stroke="#0F172A" stroke-width="7"/>
+    <!-- LED Headlight & DRL -->
+    <path d="M694 504 L792 486 L772 508 L692 518 Z" fill="#93C5FD"/>
+    <path d="M694 506 L788 488" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+    <!-- Grille & Lower Aero -->
+    <path d="M690 532 L762 532 L748 558 L695 554 Z" fill="#090E1A" stroke="#334155" stroke-width="1.5"/>
+    <!-- Side Intake -->
+    <path d="M970 520 L1230 510 L1215 538 L960 542 Z" fill="#0F172A" opacity="0.7"/>
+    <!-- Front Wheel -->
+    <circle cx="858" cy="566" r="60" fill="#070B14" stroke="#1E293B" stroke-width="6"/>
+    <circle cx="858" cy="566" r="40" fill="#0F172A" stroke="url(#rim)" stroke-width="4"/>
+    <circle cx="858" cy="566" r="14" fill="#1E293B" stroke="#94A3B8" stroke-width="2"/>
+    <g stroke="#CBD5E1" stroke-width="3" stroke-linecap="round">
+      <line x1="858" y1="528" x2="858" y2="604"/>
+      <line x1="820" y1="566" x2="896" y2="566"/>
+      <line x1="831" y1="539" x2="885" y2="593"/>
+      <line x1="885" y1="539" x2="831" y2="593"/>
+    </g>
+    <path d="M876 544 A26 26 0 0 1 884 566" stroke="#2563EB" stroke-width="6" stroke-linecap="round"/>
+    <!-- Rear Wheel -->
+    <circle cx="1296" cy="566" r="60" fill="#070B14" stroke="#1E293B" stroke-width="6"/>
+    <circle cx="1296" cy="566" r="40" fill="#0F172A" stroke="url(#rim)" stroke-width="4"/>
+    <circle cx="1296" cy="566" r="14" fill="#1E293B" stroke="#94A3B8" stroke-width="2"/>
+    <g stroke="#CBD5E1" stroke-width="3" stroke-linecap="round">
+      <line x1="1296" y1="528" x2="1296" y2="604"/>
+      <line x1="1258" y1="566" x2="1334" y2="566"/>
+      <line x1="1269" y1="539" x2="1323" y2="593"/>
+      <line x1="1323" y1="539" x2="1269" y2="593"/>
+    </g>
+    <path d="M1314 544 A26 26 0 0 1 1322 566" stroke="#2563EB" stroke-width="6" stroke-linecap="round"/>
+  </g>
+</svg>

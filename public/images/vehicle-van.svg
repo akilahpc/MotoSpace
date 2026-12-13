@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#EEF2F7"/>
+      <stop offset="100%" stop-color="#D8E0EC"/>
+    </linearGradient>
+    <linearGradient id="van" x1="120" y1="140" x2="680" y2="340" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="60%" stop-color="#E2E8F0"/>
+      <stop offset="100%" stop-color="#CBD5E1"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <rect y="346" width="800" height="154" fill="#CBD5E1" opacity="0.6"/>
+  <ellipse cx="400" cy="378" rx="285" ry="22" fill="#0F172A" opacity="0.22"/>
+  <!-- Van Body -->
+  <path d="M122 294 C124 242, 146 212, 188 188 L244 138 C264 128, 300 126, 360 126 L622 130 C652 132, 670 156, 676 196 L682 292 C682 316, 668 330, 646 330 L144 330 C126 326, 120 314, 122 294 Z" fill="url(#van)" stroke="#94A3B8" stroke-width="2"/>
+  <!-- Panoramic Windows -->
+  <path d="M214 210 L254 146 C276 138, 312 138, 362 138 L636 142 C652 144, 662 162, 664 206 Z" fill="#0F172A"/>
+  <line x1="354" y1="138" x2="352" y2="208" stroke="#334155" stroke-width="6"/>
+  <line x1="504" y1="140" x2="504" y2="207" stroke="#334155" stroke-width="6"/>
+  <!-- Headlight & Grille -->
+  <path d="M128 248 L188 238 L180 256 L124 264 Z" fill="#2563EB"/>
+  <path d="M124 274 L172 274 L164 312 L126 310 Z" fill="#0F172A"/>
+  <!-- Wheels -->
+  <g>
+    <circle cx="232" cy="332" r="46" fill="#0F172A"/>
+    <circle cx="232" cy="332" r="28" fill="#E2E8F0" stroke="#475569" stroke-width="3"/>
+    <circle cx="232" cy="332" r="9" fill="#0F172A"/>
+  </g>
+  <g>
+    <circle cx="574" cy="332" r="46" fill="#0F172A"/>
+    <circle cx="574" cy="332" r="28" fill="#E2E8F0" stroke="#475569" stroke-width="3"/>
+    <circle cx="574" cy="332" r="9" fill="#0F172A"/>
+  </g>
+</svg>

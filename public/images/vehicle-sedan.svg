@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#EEF2F7"/>
+      <stop offset="65%" stop-color="#DCE4F0"/>
+      <stop offset="100%" stop-color="#CBD5E1"/>
+    </linearGradient>
+    <linearGradient id="body" x1="120" y1="180" x2="680" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="48%" stop-color="#F1F5F9"/>
+      <stop offset="100%" stop-color="#CBD5E1"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="250" y1="165" x2="540" y2="250" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#334155"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <rect y="338" width="800" height="162" fill="#CBD5E1" opacity="0.55"/>
+  <ellipse cx="400" cy="368" rx="285" ry="22" fill="#0F172A" opacity="0.24"/>
+  <!-- Sedan Body -->
+  <path d="M108 308 C110 272, 146 250, 224 242 L308 186 C342 164, 384 156, 448 156 L538 160 C584 163, 628 190, 660 232 L682 268 C690 284, 688 318, 672 330 L132 330 C112 328, 106 320, 108 308 Z" fill="url(#body)" stroke="#94A3B8" stroke-width="2"/>
+  <!-- Glass -->
+  <path d="M294 236 L332 194 C358 172, 396 168, 446 168 L528 172 C568 174, 598 194, 622 232 Z" fill="url(#glass)"/>
+  <line x1="452" y1="168" x2="444" y2="235" stroke="#0B132B" stroke-width="6"/>
+  <!-- Character Line -->
+  <path d="M168 266 C300 250, 495 245, 650 260" stroke="#94A3B8" stroke-width="2"/>
+  <!-- Headlight -->
+  <path d="M116 282 L192 268 L178 286 L114 294 Z" fill="#2563EB" opacity="0.85"/>
+  <path d="M118 283 L188 270" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Grille -->
+  <path d="M112 302 L176 302 L166 322 L116 320 Z" fill="#0F172A"/>
+  <!-- Wheels -->
+  <g>
+    <circle cx="232" cy="332" r="46" fill="#0F172A"/>
+    <circle cx="232" cy="332" r="30" fill="#E2E8F0" stroke="#475569" stroke-width="3"/>
+    <circle cx="232" cy="332" r="10" fill="#0F172A"/>
+    <g stroke="#334155" stroke-width="3">
+      <line x1="232" y1="304" x2="232" y2="360"/>
+      <line x1="204" y1="332" x2="260" y2="332"/>
+      <line x1="212" y1="312" x2="252" y2="352"/>
+      <line x1="252" y1="312" x2="212" y2="352"/>
+    </g>
+  </g>
+  <g>
+    <circle cx="568" cy="332" r="46" fill="#0F172A"/>
+    <circle cx="568" cy="332" r="30" fill="#E2E8F0" stroke="#475569" stroke-width="3"/>
+    <circle cx="568" cy="332" r="10" fill="#0F172A"/>
+    <g stroke="#334155" stroke-width="3">
+      <line x1="568" y1="304" x2="568" y2="360"/>
+      <line x1="540" y1="332" x2="596" y2="332"/>
+      <line x1="548" y1="312" x2="588" y2="352"/>
+      <line x1="588" y1="312" x2="548" y2="352"/>
+    </g>
+  </g>
+</svg>
